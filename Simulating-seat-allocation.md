@@ -27,47 +27,47 @@ Here were the statewide results of the second vote for the six parties that were
 
 To determine which party should receive the first seat, for each party we divide the number of second votes it received by one more than twice the number of seats it's so far been allocated to get the party's quotient (short formula: q = v / (2s + 1)). The party with the highest quotient is the one that is, at the moment, the most unrepresented, and so receives the first seat. In the above example, we calculate the following quotients:
 
-|Party   |Second votes|Seats|Quotient|
-|:-------|-----------:|----:|-------:|
-|CDU     |     583,135|    0| 583,135|
-|SPD     |     399,505|    0| 399,505|
-|FDP     |     216,844|    0| 216,844|
-|Greens  |     205,471|    0| 205,471|
-|AfD     |     140,362|    0| 140,362|
-|Linke   |     124,678|    0| 124,678|
+|Party   |Second votes|Seats|Divisor|Quotient|
+|:-------|-----------:|----:|------:|-------:|
+|CDU     |     583,135|    0|      1| 583,135|
+|SPD     |     399,505|    0|      1| 399,505|
+|FDP     |     216,844|    0|      1| 216,844|
+|Greens  |     205,471|    0|      1| 205,471|
+|AfD     |     140,362|    0|      1| 140,362|
+|Linke   |     124,678|    0|      1| 124,678|
 
 The CDU has the highest quotient and thus receives the first seat, after which we recalculate the quotients with the new seat counts in mind:
 
-|Party   |Second votes|Seats|Quotient|
-|:-------|-----------:|----:|-------:|
-|CDU     |     583,135|    1| 194,378|
-|SPD     |     399,505|    0| 399,505|
-|FDP     |     216,844|    0| 216,844|
-|Greens  |     205,471|    0| 205,471|
-|AfD     |     140,362|    0| 140,362|
-|Linke   |     124,678|    0| 124,678|
+|Party   |Second votes|Seats|Divisor|Quotient|
+|:-------|-----------:|----:|------:|-------:|
+|CDU     |     583,135|    1|      3| 194,378|
+|SPD     |     399,505|    0|      1| 399,505|
+|FDP     |     216,844|    0|      1| 216,844|
+|Greens  |     205,471|    0|      1| 205,471|
+|AfD     |     140,362|    0|      1| 140,362|
+|Linke   |     124,678|    0|      1| 124,678|
 
 Because the CDU quotient is now 583,135 / (2(1) + 1) = 194,378.3, the party with the highest quotient is now the SPD, which receives the next seat and gets its quotient recalculated:
 
-|Party   |Second votes|Seats|Quotient|
-|:-------|-----------:|----:|-------:|
-|CDU     |     583,135|    1| 194,378|
-|SPD     |     399,505|    1| 133,168|
-|FDP     |     216,844|    0| 216,844|
-|Greens  |     205,471|    0| 205,471|
-|AfD     |     140,362|    0| 140,362|
-|Linke   |     124,678|    0| 124,678|
+|Party   |Second votes|Seats|Divisor|Quotient|
+|:-------|-----------:|----:|------:|-------:|
+|CDU     |     583,135|    1|      3| 194,378|
+|SPD     |     399,505|    1|      3| 133,168|
+|FDP     |     216,844|    0|      1| 216,844|
+|Greens  |     205,471|    0|      1| 205,471|
+|AfD     |     140,362|    0|      1| 140,362|
+|Linke   |     124,678|    0|      1| 124,678|
 
 This process is repeated, allocating one seat at a time and recalculating quotients under the new seat distribution, until all 22 seats have been allocated. The table we end up with looks like this:
 
-|Party   |Second votes|Seats|Quotient|
-|:-------|-----------:|----:|-------:|
-|CDU     |     583,135|    8|  34,302|
-|SPD     |     399,505|    6|  30,731|
-|FDP     |     216,844|    3|  30,978|
-|Greens  |     205,471|    3|  29,353|
-|AfD     |     140,362|    2|  28,072|
-|Linke   |     124,678|    2|  24,396|
+|Party   |Second votes|Seats|Divisor|Quotient|
+|:-------|-----------:|----:|------:|-------:|
+|CDU     |     583,135|    8|     17|  34,302|
+|SPD     |     399,505|    6|     13|  30,731|
+|FDP     |     216,844|    3|      7|  30,978|
+|Greens  |     205,471|    3|      7|  29,353|
+|AfD     |     140,362|    2|      5|  28,072|
+|Linke   |     124,678|    2|      5|  24,396|
 
 So we get a seat allocation in Schleswig-Holstein of 8 seats to the CDU, 6 to the SPD, 3 to each of the FDP and Greens, and 2 to each of AfD and Linke. Similar calculations are performed separately in each of the other 15 states; the seat allocations they arrive at form a minimum seat guarantee for each party in the state. 
 
@@ -79,14 +79,14 @@ Under MMPR the CDU still keeps all of those constituency seats; we simply say th
 ### Allocation of leveling seats
 The degree to which a party is represented in the Bundestag can be quantified by dividing the number of second votes it received by the number of seats it has; the leveling step achieves proportionality by forcing all parties to have the same or extremely close values for this quotient. For reasons unclear to me, the procedure requires that to calculate the quotients we divide the number of second votes received nationwide not by the number of seats but by the number of seats minus 0.5. The difference is minor, but it's there.
 
-|Party   |Second votes|Seats| Quotient|
-|:-------|-----------:|----:|--------:|
-|CDU/CSU |  15,317,344|  247| 62,319.3|
-|SPD     |   9,539,381|  133| 71,995.3|
-|AfD     |   5,878,115|   81| 73,020.1|
-|FDP     |   4,999,449|   65| 77,510.8|
-|Linke   |   4,297,270|   59| 73,457.6|
-|Greens  |   4,158,400|   57| 73,600.0|
+|Party   |Second votes|Seats|Divisor| Quotient|
+|:-------|-----------:|----:|------:|--------:|
+|CDU/CSU |  15,317,344|  247|  246.5| 62,319.3|
+|SPD     |   9,539,381|  133|  132.5| 71,995.3|
+|AfD     |   5,878,115|   81|   80.5| 73,020.1|
+|FDP     |   4,999,449|   65|   64.5| 77,510.8|
+|Linke   |   4,297,270|   59|   58.5| 73,457.6|
+|Greens  |   4,158,400|   57|   56.5| 73,600.0|
 
 Since the CDU/CSU has the smallest quotient out of the six, we divide each party's number of second votes by the CDU/CSU quotient and round to the nearest integer to obtain the target number of seats for each party. The difference between that target number and the number of seats they have right now is the number of leveling seats the party is awarded. Note that, because of rounding and the peculiar choice of divisor when calculating the quotients, the most overrepresented party can lose a seat or two during leveling.
 
@@ -103,23 +103,23 @@ Now it remains to take each party's leveling seats and distribute them across th
 
 Taking the SPD as an example, their statewide second vote totals and pre-leveling seat allocation was as follows:
 
-|State                 |SPD second votes|    Seats| Quotient|
-|:---------------------|---------------:|--------:|---------|
-|Schleswig-Holstein    |         399,505|        5| 36,318.6|
-|Mecklenburg-Vorpommern|         139,689|        2| 27,937.8|
-|Hamburg               |         229,862|        5| 20,896.5|
-|Niedersachsen         |       1,275,172|       17| 36,433.5|
-|Bremen                |          88,944|        2| 17,788.8|
-|Brandenburg           |         261,822|        4| 29,091.3|
-|Sachsen-Anhalt        |         188,980|        3| 26,997.1|
-|Berlin                |         334,253|        5| 30,386.6|
-|Nordrhein-Westfalen   |       2,557,876|       35| 36,026.4|
-|Sachsen               |         261,105|        4| 29,011.7|
-|Hessen                |         788,427|       11| 34,279.4|
-|Thüringen             |         171,032|        2| 34,206.4|
-|Rheinland-Pfalz       |         570,518|        8| 33,559.8|
-|Bayern                |       1,130,931|       15| 36,481.6|
-|Baden-Württemberg     |         982,370|       13| 36,384.1|
-|Saarland              |         158,895|        2| 31,779.0|
+|State                 |SPD second votes|    Seats|Divisor| Quotient|
+|:---------------------|---------------:|--------:|------:|--------:|
+|Schleswig-Holstein    |         399,505|        5|     11| 36,318.6|
+|Mecklenburg-Vorpommern|         139,689|        2|      5| 27,937.8|
+|Hamburg               |         229,862|        5|     11| 20,896.5|
+|Niedersachsen         |       1,275,172|       17|     35| 36,433.5|
+|Bremen                |          88,944|        2|      5| 17,788.8|
+|Brandenburg           |         261,822|        4|      9| 29,091.3|
+|Sachsen-Anhalt        |         188,980|        3|      7| 26,997.1|
+|Berlin                |         334,253|        5|     11| 30,386.6|
+|Nordrhein-Westfalen   |       2,557,876|       35|     71| 36,026.4|
+|Sachsen               |         261,105|        4|      9| 29,011.7|
+|Hessen                |         788,427|       11|     23| 34,279.4|
+|Thüringen             |         171,032|        2|      5| 34,206.4|
+|Rheinland-Pfalz       |         570,518|        8|     17| 33,559.8|
+|Bayern                |       1,130,931|       15|     31| 36,481.6|
+|Baden-Württemberg     |         982,370|       13|     27| 36,384.1|
+|Saarland              |         158,895|        2|      5| 31,779.0|
 
 We would then award leveling seats one at a time to the state with the highest quotient and recalculate the quotients&mdash;Bayern, then Niedersachsen, then Baden-Württemberg, and so on&mdash;until all 20 leveling seats were exhausted, after which we would finally have the number of seats awarded to the SPD in each of the 16 states. Doing the same for the other five parties yields the allocation of seats across all states and parties.
