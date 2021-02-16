@@ -77,9 +77,7 @@ This is not the end, however. In performing this calculation we pretended that a
 Under MMPR the CDU still keeps all of those constituency seats; we simply say that they received two **overhang seats** in Schleswig-Holstein. Instead of further penalizing them in the party-list seat allocation, MMPR does further calculations. In general, because the CDU (along with its sister party in Bavaria, the CSU) won the first vote by a healthy margin nationwide, it won a disproportionately large number of direct mandates despite winning only 37% of the first votes nationally and thus received a lot of overhang seats. As such, even allocating the 299 party-list seats left the balance of seats disproportionately tilted toward the CDU/CSU, which ended this stage of the seat calculation with more than 38% of the seats even though they won less than 35% of the second votes cast for the six eligible parties. As a result, the German system awards **leveling seats** to the parties that are underrepresented relative to the most overrepresented party (which in this case was the CDU).
 
 ### Allocation of leveling seats
-The degree to which 
-
-For reasons unclear to me, the procedure requires that to calculate the quotients we divide the number of second votes received nationwide not by the number of seats but by the number of seats minus 0.5. The difference is minor, but it's there.
+The degree to which a party is represented in the Bundestag can be quantified by dividing the number of second votes it received by the number of seats it has; the leveling step achieves proportionality by forcing all parties to have the same or extremely close values for this quotient. For reasons unclear to me, the procedure requires that to calculate the quotients we divide the number of second votes received nationwide not by the number of seats but by the number of seats minus 0.5. The difference is minor, but it's there.
 
 |Party   |Second votes|Seats| Quotient|
 |:-------|-----------:|----:|--------:|
