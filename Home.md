@@ -6,11 +6,11 @@ Here's where the parties stand in the current polling average as used by the for
 ![](https://github.com/thisismactan/Germany-2021/blob/master/output/viz/poll_average_graph.png)
 
 Relative to their 2017 performances,
-* the CDU/CSU are polling **roughly the same** (32.9% of the vote in 2017);
+* the CDU/CSU are polling **slightly worse** (32.9% of the vote in 2017);
 * the SPD is polling **significantly worse** (down from 20.5%);
 * AfD is polling **slightly worse** (down from 12.6%);
 * the FDP is polling **slightly worse** (down from 10.7%);
-* Die Linke is polling **roughly the same** (down from 9.2%);
+* Die Linke is polling **slightly worse** (down from 9.2%);
 * the Greens are polling **much better** (up from 8.9%).
 
 Here's how polls have changed since the beginning of the year (note that because the trend is smoothed over the previous five days of polling, the most recent value in the trend line will not necessarily match the current polling average above):
