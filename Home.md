@@ -6,7 +6,7 @@ Here's where the parties stand in the current polling average as used by the for
 ![](https://github.com/thisismactan/Germany-2021/blob/master/output/viz/poll_average_graph.png)
 
 Relative to their 2017 performances,
-* the CDU/CSU are polling **slightly worse** (32.9% of the vote in 2017);
+* the CDU/CSU are polling **somewhat worse** (32.9% of the vote in 2017);
 * the SPD is polling **significantly worse** (down from 20.5%);
 * AfD is polling **slightly worse** (down from 12.6%);
 * the FDP is polling **slightly worse** (down from 10.7%);
