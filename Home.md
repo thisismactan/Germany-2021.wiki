@@ -7,9 +7,9 @@ Here's where the parties stand in the current polling average as used by the for
 
 Relative to their 2017 performances,
 * the CDU/CSU are polling **much worse** (32.9% of the vote in 2017);
-* the SPD is polling **significantly worse** (down from 20.5%);
+* the SPD is polling **much worse** (down from 20.5%);
 * AfD is polling **slightly worse** (down from 12.6%);
-* the FDP is polling **slightly worse** (down from 10.7%);
+* the FDP is polling **roughly the same** (10.9% in 2017);
 * Die Linke is polling **slightly worse** (down from 9.2%);
 * the Greens are polling **much better** (up from 8.9%).
 
@@ -26,7 +26,7 @@ Because of [how seat allocation works](https://github.com/thisismactan/Germany-2
 ![](https://github.com/thisismactan/Germany-2021/blob/master/output/viz/bundestag_size.png)
 
 ### Seats by party
-The main output of the forecast is the projected number of seats for each party. Currently the forecast expects the CDU/CSU to remain the largest party in the Bundestag with roughly the same number of seats as they currently hold (245), although it also expects them to fall well short of a majority:
+The main output of the forecast is the projected number of seats for each party. Currently the forecast expects the CDU/CSU to remain the largest party in the Bundestag, although with a reduced number of seats. It also thinks there's a good chance the Greens could come in first, although it does not expect any party to win a majority of seats.
 
 ![](https://github.com/thisismactan/Germany-2021/blob/master/output/viz/forecasted_natl_seats_graph.png)
 
@@ -46,4 +46,4 @@ These are the six coalitions most likely to form, and not even all of these seem
 
 ![](https://github.com/thisismactan/Germany-2021/blob/master/output/viz/coalition_prob_timeline.png)
 
-At the moment, the forecast thinks it will most likely be the CDU that leads the next government, and they would almost certainly need the support of one of the center-left parties (the SPD or the Greens) to form a majority coalition. Note that this does not at all account for the likelihood of the named parties actually reaching an agreement; it's just keeping track of whether they *could* form a majority from a numerical standpoint. Since there's overlap between the parties, there's also no need for the probabilities to sum to 100%.
+At the moment, the forecast thinks the next government will most likely have to include both the CDU/CSU and the Greens, and another party might also be required to form a majority. Note that this does not at all account for the likelihood of the named parties actually reaching an agreement; it's just keeping track of whether they *could* form a majority from a numerical standpoint. Since there's overlap between the parties, there's also no need for the probabilities to sum to 100%.
