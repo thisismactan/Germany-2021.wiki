@@ -26,7 +26,7 @@ Because of [how seat allocation works](https://github.com/thisismactan/Germany-2
 ![](https://github.com/thisismactan/Germany-2021/blob/master/output/viz/bundestag_size.png)
 
 ### Seats by party
-The main output of the forecast is the projected number of seats for each party. Currently the forecast expects the CDU/CSU to remain the largest party in the Bundestag, although with a reduced number of seats. It also thinks there's a good chance the Greens could come in first, although it does not expect any party to win a majority of seats.
+The main output of the forecast is the projected number of seats for each party. Currently the forecast thinks it's a toss-up as to whether the CDU/CSU or the Greens will be the largest party in the Bundestag, although it does not expect any one party to win a majority.
 
 ![](https://github.com/thisismactan/Germany-2021/blob/master/output/viz/forecasted_natl_seats_graph.png)
 
